@@ -2,7 +2,7 @@
 name = "sheikh"
 version = "0.1.0"
 description = "An extensible, terminal-first agentic tool."
-authors = ["Jules"]
+authors = ["sheikh-cli"]
 license = "Apache-2.0"
 packages = [{include = "sheikh", from = "src"}]
 

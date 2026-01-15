@@ -2,10 +2,11 @@
 # src/sheikh/main.py
 import typer
 from rich.console import Console
-from sheikh.openrouter import get_response
+from sheikh.router import AgentRouter
 
 app = typer.Typer()
 console = Console()
+router = AgentRouter()
 
 @app.command()
 def main(
@@ -15,7 +16,7 @@ def main(
     Sheikh: An extensible, terminal-first agentic tool.
     """
     with console.status("[bold green]Sheikh is thinking...[/bold green]"):
-        response = get_response(prompt)
+        response = router.get_response(prompt)
     console.print(f"[bold green]Sheikh says:[/bold green] {response}")
 
 if __name__ == "__main__":

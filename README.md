@@ -2,6 +2,22 @@
 
 Sheikh is an extensible, terminal-first agentic tool designed for developers who live in the command line.
 
+## Architecture
+
+Sheikh is designed with a modular and extensible architecture, allowing for the easy addition of new agents and adapters.
+
+```
+CLI
+ ↓
+Agent Router
+ ↓
+Agent (prompt + rules)
+ ↓
+OpenRouter Adapter
+ ↓
+Free Model
+```
+
 ## Features
 
 - **🔌 Extensible:** MCP (Model Context Protocol) support for custom integrations.
@@ -19,6 +35,8 @@ Sheikh is an extensible, terminal-first agentic tool designed for developers who
 ### Set the API Key
 
 Before using Sheikh, you need to set your OpenRouter API key as an environment variable. You can get a free key from the [OpenRouter website](https://openrouter.ai/).
+
+To make the key available in all your terminal sessions, add the following line to your shell configuration file (e.g., `~/.bashrc`, `~/.zshrc`):
 
 ```bash
 export OPENROUTER_API_KEY="your-api-key"

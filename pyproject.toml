@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "sheikh"
+version = "0.1.0"
+description = "An extensible, terminal-first agentic tool."
+authors = ["sheikh-cli"]
+license = "Apache-2.0"
+packages = [{include = "sheikh", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+typer = {extras = ["all"], version = "^0.9.0"}
+rich = "^13.3.5"
+httpx = "^0.28.1"
+
+[tool.poetry.scripts]
+sheikh = "sheikh.main:app"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
